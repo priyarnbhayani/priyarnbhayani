@@ -1,6 +1,6 @@
 # Priya RN Bhayani
 
-I work on machine learning, natural language processing and scientific computing. My research interests include how transformers store information, how numerical precision affects attention and how to evaluate language models when the evidence is incomplete.
+I work on machine learning, natural language processing and scientific computing. My research interests include how numerical precision affects attention and how to evaluate language models when the evidence is incomplete.
 
 I studied Advanced Artificial Intelligence at University College Dublin. During research internships at the **Reserve Bank of India** and the **Centre for Development of Advanced Computing (C-DAC)**, I built systems for extracting information from documents and classifying security-related text.
 
@@ -19,8 +19,8 @@ I studied Advanced Artificial Intelligence at University College Dublin. During 
 
 ## Research and experiments
 
-**Transformer theory and numerical methods**  
-[Softmax Transformers](https://github.com/priyarnbhayani/softmax-transformers) studies the relationship between storage, computation and precision. The repository includes mathematical arguments, a memory decoder and numerical checks. Related experiments cover [language model scaling](https://github.com/priyarnbhayani/llm-scaling) and [asymmetric quantisation](https://github.com/priyarnbhayani/asymmetric-quantization).
+**Language models and numerical methods**  
+My experiments cover [language model scaling](https://github.com/priyarnbhayani/llm-scaling) and [asymmetric quantisation](https://github.com/priyarnbhayani/asymmetric-quantization).
 
 **Language models and agents**  
 [Fine-tuning TinyLlama with LoRA](https://github.com/priyarnbhayani/distilling-satire) · [Poker McPokerFace](https://github.com/priyarnbhayani/poker-llm-agents) · [Reasoning across variants of the Zebra puzzle](https://github.com/priyarnbhayani/einstein-reasoning) · [AutoAudit](https://github.com/priyarnbhayani/autoaudit)
