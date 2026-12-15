@@ -1,6 +1,8 @@
-# Priya RN Bhayani
+# Priya RN. Bhayani
 
 I work on machine learning, natural language processing and scientific computing. My research interests include how numerical precision affects attention and how to evaluate language models when the evidence is incomplete.
+
+At **Tyndall National Institute** (June to December 2026), I analysed 71 semiconductor research papers to see how international collaborations affect publication counts by country.
 
 I studied Advanced Artificial Intelligence at University College Dublin. During research internships at the **Reserve Bank of India** and the **Centre for Development of Advanced Computing (C-DAC)**, I built systems for extracting information from documents and classifying security-related text.
 
