@@ -4,15 +4,15 @@ I work on machine learning, natural language processing and scientific computing
 
 I studied Advanced Artificial Intelligence at University College Dublin. During research internships at the **Reserve Bank of India** and the **Centre for Development of Advanced Computing (C-DAC)**, I built systems for extracting information from documents and classifying security-related text.
 
-[Research portfolio](https://priyarnbhayani.github.io/) · [LinkedIn](https://www.linkedin.com/in/priyarnbhayani/)
+[Research portfolio](https://priyarnbhayani.github.io/) · [CV](https://priyarnbhayani.github.io/Priya-Bhayani-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/priyarnbhayani/)
 
 ## Selected projects
 
 | Project | Research and implementation |
 | --- | --- |
-| [RFP Document Intelligence](https://github.com/priyarnbhayani/rfp-intelligence) | Trace procurement requirements to their source pages and compare tender amendments. I worked on document review, prompts and the evaluation interface. |
+| [RFP Document Intelligence](https://github.com/priyarnbhayani/rfp-intelligence) | Trace procurement requirements to their source pages and compare tender amendments. I worked on document review, prompts and the evaluation interface. [Inspect the saved questions](https://priyarnbhayani.github.io/#rfp). |
 | [Ireland Regional Ageing Atlas](https://github.com/priyarnbhayani/ireland-ageing-atlas) | Compare population projections across eight Irish regions under two migration scenarios. [Explore the atlas](https://priyarnbhayani.github.io/ireland-ageing-atlas/). |
-| [CoastAction](https://github.com/priyarnbhayani/coastaction) | Darshil and I investigated where to collect water samples using marine forecasts, satellite observations and spatial coverage. |
+| [CoastAction](https://github.com/priyarnbhayani/coastaction) | Darshil and I investigated where to collect water samples using marine forecasts, satellite observations and spatial coverage. [Compare sampling plans](https://priyarnbhayani.github.io/#coast). |
 | [TenderBench](https://github.com/priyarnbhayani/tenderbench) | Measure whether a search finds the reference passage and what fraction of the available evidence it retrieves. |
 | [Attention Compression](https://github.com/priyarnbhayani/attention-compression) | Test how feedback from earlier outputs changes the error introduced by quantising attention keys. |
 | [Multimodal Health](https://github.com/priyarnbhayani/multimodal-health) | My contribution to this team study was exploratory analysis and breast ultrasound image classification. The team also examined clinical features and multimodal fusion. |
